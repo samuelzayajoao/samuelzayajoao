@@ -7,7 +7,7 @@
 <p align="center">📍 Luanda, Angola &nbsp;•&nbsp; 🗣️ Portuguese (native) · English (advanced)</p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU-USUARIO"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://www.linkedin.com/in/samuel-joão-b0188b312"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:samuelzaya41@gmail.com"><img src="https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://jobai.co.ao"><img src="https://img.shields.io/badge/JOBAI-111827?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
